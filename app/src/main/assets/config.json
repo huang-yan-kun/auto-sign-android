@@ -1,0 +1,59 @@
+{
+  "time": "07:40",
+  "only": "",
+  "tasks": [
+    {
+      "name": "京东-签到领京豆",
+      "pkg": "com.jingdong.app.mall",
+      "enabled": true,
+      "steps": [
+        { "a": "launch" },
+        { "a": "wait", "ms": 2000 },
+        { "a": "dismiss", "texts": ["跳过", "跳过广告", "关闭", "我知道了", "以后再说"] },
+        { "a": "tap", "texts": ["我的", "我的京东"], "timeout": 10000 },
+        { "a": "tap", "texts": ["签到领京豆", "签到领豆", "京豆"], "timeout": 8000 },
+        { "a": "wait", "ms": 1500 },
+        { "a": "tap", "texts": ["立即签到", "签到"], "timeout": 6000, "required": false },
+        { "a": "assert", "texts": ["已签到", "签到成功", "明日再来", "已连续签到"], "timeout": 5000, "required": false },
+        { "a": "back" },
+        { "a": "home" }
+      ]
+    },
+    {
+      "name": "支付宝-签到领积分",
+      "pkg": "com.eg.android.AlipayGphone",
+      "enabled": true,
+      "steps": [
+        { "a": "launch" },
+        { "a": "wait", "ms": 2000 },
+        { "a": "dismiss", "texts": ["跳过", "关闭", "我知道了", "稍后再说"] },
+        { "a": "tap", "texts": ["我的"], "timeout": 10000 },
+        { "a": "wait", "ms": 1200 },
+        { "a": "tap", "texts": ["支付宝会员"], "timeout": 8000 },
+        { "a": "wait", "ms": 1800 },
+        { "a": "tap", "texts": ["签到", "去签到", "签到领积分"], "timeout": 6000 },
+        { "a": "assert", "texts": ["已签到", "签到成功", "明天再来"], "timeout": 5000, "required": false },
+        { "a": "back" },
+        { "a": "home" }
+      ]
+    },
+    {
+      "name": "米游社-游戏签到",
+      "pkg": "com.mihoyo.hyperion",
+      "enabled": true,
+      "steps": [
+        { "a": "launch" },
+        { "a": "wait", "ms": 2000 },
+        { "a": "dismiss", "texts": ["跳过", "关闭", "我知道了"] },
+        { "a": "tap", "texts": ["我的"], "timeout": 10000 },
+        { "a": "wait", "ms": 1200 },
+        { "a": "tap", "texts": ["游戏签到", "签到福利", "每日签到"], "timeout": 8000 },
+        { "a": "wait", "ms": 2000 },
+        { "a": "tap", "texts": ["签到", "立即签到"], "timeout": 6000, "required": false },
+        { "a": "assert", "texts": ["已签到", "签到成功", "明日再来"], "timeout": 5000, "required": false },
+        { "a": "back" },
+        { "a": "home" }
+      ]
+    }
+  ]
+}

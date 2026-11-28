@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">顺手签到</string>
+    <string name="service_label">顺手签到-自动点击服务</string>
+    <string name="service_desc">用于代替手指完成各应用的每日签到，只点击、不读取输入内容。</string>
+</resources>
